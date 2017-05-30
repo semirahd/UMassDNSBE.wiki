@@ -14,3 +14,13 @@ List in Google doc: https://drive.google.com/open?id=0B0zylIC9yQyFRFN2Zm1UZzFndD
 
 + Plan sponsors and company collabs
   - Twitter
+
+
+
+
+
+
+
++ Resources for Professional Workshops:
+  -Thorough guide on Github about getting an internship: https://github.com/cassidoo/getting-a-gig/blob/master/README.md
+  - Playing the Internship game: https://github.com/evykassirer/playing-the-internship-game 
